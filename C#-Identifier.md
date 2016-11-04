@@ -20,12 +20,12 @@ var valid = SyntaxFacts.IsValidIdentifier(str);
 
 ### Annotation
 
-See identifiers @ [MSDN](https://msdn.microsoft.com/en-us/library/aa664670(v=vs.71).aspx) and keywords @ [MSDN](https://msdn.microsoft.com/en-us/library/aa664671(v=vs.71).aspx)
+[Written-out ruleset](https://msdn.microsoft.com/en-us/library/aa664670(v=vs.71).aspx)
 
 * **identifier**:
   * **available-identifier `|` '@' identifier-or-keyword**
 * available-identifier:
-  * identifier-or-keyword without keyword
+  * identifier-or-keyword `except` keyword<sup>1</sup>
 * identifier-or-keyword:
   * identifier-start-character identifier-part-characters `?`
 * identifier-start-character:
@@ -33,7 +33,7 @@ See identifiers @ [MSDN](https://msdn.microsoft.com/en-us/library/aa664670(v=vs.
 * identifier-part-characters:
   * identifier-part-character `+`
 * identifier-part-character:
-  * Lu `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl `|` Nd `|` Pc `|` Mn `|` Mc `|` Cf
+  * Lu<sup>2</sup> `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl `|` Nd `|` Pc `|` Mn `|` Mc `|` Cf
 * letter-character:
   * Lu `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl
 * combining-character:
@@ -44,3 +44,8 @@ See identifiers @ [MSDN](https://msdn.microsoft.com/en-us/library/aa664670(v=vs.
   * Pc
 * formatting-character:
   * Cf
+
+***
+
+1) [Keywords](https://msdn.microsoft.com/en-us/library/aa664671(v=vs.71).aspx)
+2) [Unicode classes](http://www.fileformat.info/info/unicode/category/index.htm)
