@@ -25,7 +25,7 @@ var valid = SyntaxFacts.IsValidIdentifier(str);
 * **identifier**:
   * **available-identifier `|` '@' identifier-or-keyword**
 * available-identifier:
-  * identifier-or-keyword `except` keyword<sup>1</sup>
+  * identifier-or-keyword `except` keyword<sup>1)</sup>
 * identifier-or-keyword:
   * identifier-start-character identifier-part-characters `?`
 * identifier-start-character:
@@ -33,7 +33,7 @@ var valid = SyntaxFacts.IsValidIdentifier(str);
 * identifier-part-characters:
   * identifier-part-character `+`
 * identifier-part-character:
-  * Lu<sup>2</sup> `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl `|` Nd `|` Pc `|` Mn `|` Mc `|` Cf
+  * Lu<sup>2)</sup> `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl `|` Nd `|` Pc `|` Mn `|` Mc `|` Cf
 * letter-character:
   * Lu `|` Ll `|` Lt `|` Lm `|` Lo `|` Nl
 * combining-character:
@@ -47,5 +47,6 @@ var valid = SyntaxFacts.IsValidIdentifier(str);
 
 ***
 
-1) [Keywords](https://msdn.microsoft.com/en-us/library/aa664671(v=vs.71).aspx) 
+1) [Keywords](https://msdn.microsoft.com/en-us/library/aa664671(v=vs.71).aspx)
+
 2) [Unicode classes](http://www.fileformat.info/info/unicode/category/index.htm)
